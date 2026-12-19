@@ -8,8 +8,6 @@
 
 I build production web applications end to end — from the interface and APIs to the database and deployment.
 
-[Portfolio](https://lucassgiordano.github.io/portfolio/) · [GitHub](https://github.com/lucassGiordano)
-
 </div>
 
 ---
