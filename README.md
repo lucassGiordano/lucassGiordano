@@ -1,8 +1,8 @@
 <div align="center">
 
-# Lucas Giordano
+<img src="assets/banner.svg" alt="Lucas Giordano — Full-Stack Developer" width="780" />
 
-**Full-Stack Developer** · React & Next.js · TypeScript · Node.js · PostgreSQL
+<br/>
 
 I build production web applications end to end — from the interface and APIs to the database and deployment.
 
