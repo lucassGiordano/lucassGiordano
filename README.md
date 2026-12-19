@@ -2,7 +2,7 @@
 
 <div align="center">
 
-<img src="assets/banner.gif" alt="Lucas Giordano — full-stack developer. A dithered moth gently moving its wings" width="100%" />
+<img src="assets/moth-dither.gif" alt="Lucas Giordano — full-stack developer. A dithered moth gently moving its wings" width="100%" />
 
 <br/>
 
