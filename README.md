@@ -49,7 +49,7 @@ Help-desk platform where users sign in, create support tickets and chat in real 
 `React 19` `Vite` `Tailwind CSS 4` `Express 5` `Socket.IO` `MySQL 8` `JWT` `Docker Compose`
 
 ### 🌐 Logistics by JGS — Corporate website
-**[Code](https://github.com/lucassGiordano/JGS-Landing)**
+**[Live](https://logisticsbyjgs.com.ar) · [Code](https://github.com/lucassGiordano/JGS-Landing)**
 
 China-to-Argentina door-to-door imports landing page with interactive 3D scenes, multi-page content and Cloudflare deployment.
 
