@@ -1,6 +1,8 @@
+<!-- Banner: CC0 photo of a giant leopard moth (iNaturalist obs. 83807898, user wildreturn) turned into an animated halftone -->
+
 <div align="center">
 
-<img src="assets/banner.svg" alt="Lucas Giordano — Full-Stack Developer" width="780" />
+<img src="assets/banner.gif" alt="Animated halftone giant leopard moth flapping its wings" width="780" />
 
 <br/>
 
