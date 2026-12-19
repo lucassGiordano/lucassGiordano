@@ -16,7 +16,8 @@ I build production web applications end to end — from the interface and APIs t
 
 - **Frontend:** React 19, Next.js (App Router), Vite, Tailwind CSS, Three.js
 - **Backend:** Node.js, Express, REST APIs, Prisma, Supabase (Auth, RLS, Edge Functions)
-- **Data & infrastructure:** PostgreSQL, Docker / Docker Compose, Vercel, Cloudflare
+- **Data & infrastructure:** PostgreSQL, MySQL, Docker / Docker Compose, Vercel, Cloudflare
+- **AI integration (local & cloud):** Ollama, speech recognition / TTS pipelines
 - **Background:** Java (Swing, OOP) and C
 
 ## Featured projects
@@ -33,31 +34,26 @@ Multi-brand warehouse management system operated without scanners: 2D warehouse 
 
 `Next.js 16` `React 19` `TypeScript (strict)` `Prisma 7` `PostgreSQL 18` `Docker Compose`
 
+### 🎙️ CAINE — Discord voice bot with local AI
+**[Code](https://github.com/lucassGiordano/caine-discord-bot)**
+
+Voice bot for Discord that talks in voice channels using a fully local AI pipeline: VoiceStudio for text-to-speech with a cloned voice profile and Ollama for the LLM — no cloud. Supports slash commands, speech recognition (`/escuchar`), trigger words, barge-in (interruptions), multiple personas and a benchmark suite measuring latency and response quality.
+
+`TypeScript` `Bun` `discord.js` `@discordjs/voice` `Ollama` `VoiceStudio TTS` `Whisper STT` `ffmpeg`
+
+### 🎫 SoporteIA — Support tickets & real-time chat platform *(in development)*
+**[Code](https://github.com/lucassGiordano/SoporteIA)**
+
+Help-desk platform where users sign in, create support tickets and chat in real time. JWT authentication for REST and Socket.IO, MySQL persistence and a full Docker Compose environment (database + API + frontend with hot reload). Next milestone: AI-powered first-line replies.
+
+`React 19` `Vite` `Tailwind CSS 4` `Express 5` `Socket.IO` `MySQL 8` `JWT` `Docker Compose`
+
 ### 🌐 Logistics by JGS — Corporate website
 **[Code](https://github.com/lucassGiordano/JGS-Landing)**
 
 China-to-Argentina door-to-door imports landing page with interactive 3D scenes, multi-page content and Cloudflare deployment.
 
 `JavaScript` `Three.js / WebGL` `Cloudflare`
-
-### 🤖 NexaStudio — Landing page & backend API
-**[Live](https://nexastudio.ar) · [Landing](https://github.com/lucassGiordano/Landing-Page-Nexastudio) · [API](https://github.com/lucassGiordano/nexastudio-backend)**
-
-Marketing site and backend API for a web development & AI agency, both deployed on Vercel.
-
-`HTML` `CSS` `JavaScript` `Node.js` `Express` `Vercel`
-
-### 🧩 Orner — Modular organization app
-**[Code](https://github.com/lucassGiordano/Orner)**
-
-Web app to create and organize information in a modular, flexible way, with authentication, registration and a dashboard.
-
-`React` `Express` `MongoDB`
-
-### 💼 Personal portfolio
-**[Live](https://lucassgiordano.github.io/portfolio/) · [Code](https://github.com/lucassGiordano/portfolio)**
-
-`React` `Vite` `GitHub Pages`
 
 ## GitHub stats
 
