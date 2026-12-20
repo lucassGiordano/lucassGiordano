@@ -8,6 +8,8 @@
 
 I build production web applications end to end — from the interface and APIs to the database and deployment.
 
+[LinkedIn](https://www.linkedin.com/in/giordano-lucas-521934364/) · [Email](mailto:lucasgiordano6789@gmail.com)
+
 </div>
 
 ---
@@ -55,13 +57,12 @@ China-to-Argentina door-to-door imports landing page with interactive 3D scenes,
 
 `JavaScript` `Three.js / WebGL` `Cloudflare`
 
-## GitHub stats
+## Languages
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=lucassGiordano&show_icons=true&hide_border=true&theme=transparent" alt="GitHub stats" />
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=lucassGiordano&layout=compact&hide_border=true&theme=transparent" alt="Top languages" />
 </p>
 
 ---
 
-<p align="center"><i>Open to freelance projects and full-time opportunities.</i></p>
+<p align="center"><i>Open to freelance projects and full-time opportunities — <a href="mailto:lucasgiordano6789@gmail.com">lucasgiordano6789@gmail.com</a></i></p>
