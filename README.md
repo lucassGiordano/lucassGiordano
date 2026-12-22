@@ -36,10 +36,10 @@ Multi-brand warehouse management system operated without scanners: 2D warehouse 
 
 `Next.js 16` `React 19` `TypeScript (strict)` `Prisma 7` `PostgreSQL 18` `Docker Compose`
 
-### 🎙️ CAINE — Discord voice bot with local AI
-**[Code](https://github.com/lucassGiordano/caine-discord-bot)**
+### 🎙️ Voz IA — Discord voice bots with local AI
+**[Code](https://github.com/lucassGiordano/voz-ia)**
 
-Voice bot for Discord that talks in voice channels using a fully local AI pipeline: VoiceStudio for text-to-speech with a cloned voice profile and Ollama for the LLM — no cloud. Supports slash commands, speech recognition (`/escuchar`), trigger words, barge-in (interruptions), multiple personas and a benchmark suite measuring latency and response quality.
+Voice bots for Discord that talk in voice channels using a fully local AI pipeline: VoiceStudio for text-to-speech with cloned voice profiles and Ollama for the LLM — no cloud. Supports multiple characters (CAINE is the first), slash commands, speech recognition (`/escuchar`), trigger words, barge-in (interruptions) and a benchmark suite measuring latency and response quality.
 
 `TypeScript` `Bun` `discord.js` `@discordjs/voice` `Ollama` `VoiceStudio TTS` `Whisper STT` `ffmpeg`
 
